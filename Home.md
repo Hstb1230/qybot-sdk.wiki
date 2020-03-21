@@ -4,4 +4,6 @@
 
 比较咕, 更新会慢, 如果哪里没写清楚, 同样可以在 [Issues] 提建议.
 
+Tips: 有些地方其实可以看SDK(如C++)的使用样例
+
 [Issues]: https://github.com/Hstb1230/qybot-sdk/issues
