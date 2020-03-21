@@ -4,7 +4,7 @@
 
 比较咕, 更新会慢, 如果哪里没写清楚, 同样可以在 [Issues] 提建议.
 
-Tips: 有些地方其实可以看[SDK]\( 如[C++] \)的使用样例
+Tips: 有些地方其实可以看[SDK]\( 比如 [C++] \)的使用样例
 
 [Issues]: https://github.com/Hstb1230/qybot-sdk/issues
 [SDK]: https://github.com/Hstb1230/qybot-sdk#sdk-list
